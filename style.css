@@ -1,0 +1,333 @@
+/* ==================== BODY ==================== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+
+
+  /* Background mặc định */
+  background: url('https://static.vecteezy.com/system/resources/previews/008/167/404/original/simply-soft-gradation-technology-background-free-vector.jpg')
+              no-repeat center center fixed;
+  background-size: cover;
+
+
+  /* Hiệu ứng chuyển nền mượt */
+  transition: background-image 0.2s ease-in-out;
+}
+
+
+/* ==================== HEADER ==================== */
+header {
+  background: rgba(0,0,0,0.7);
+  color: white;
+  padding-bottom: 10px;
+}
+
+
+.header-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+}
+
+
+.profile-img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-bottom: 10px;
+}
+
+
+.header-text h1 {
+  font-size: 28px;
+  text-align: center;
+}
+
+
+.header-text h2 {
+  font-size: 18px;
+  text-align: center;
+  color: #ccc;
+}
+
+
+/* ==================== NAVIGATION MENU ==================== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: linear-gradient(90deg, #ff7e5f, #feb47b);
+  text-align: center;
+  padding: 10px 0;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+
+.navbar li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+
+.navbar a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+
+/* ==================== MAIN CONTENT ==================== */
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+
+.card {
+  background: rgba(255, 255, 255, 0.92);
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+
+h3 {
+  margin-top: 0;
+  text-align: center;
+  text-transform: uppercase;
+  border-bottom: 2px solid #333;
+  padding-bottom: 5px;
+  color: #222;
+}
+
+
+/* ==================== ABOUT ME IMAGE ==================== */
+.section-img {
+  width: 60%;
+  max-width: 300px;
+  border-radius: 10px;
+  display: block;
+  margin: 15px auto;
+}
+
+
+/* ==================== SERVICES ==================== */
+.services-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
+
+
+.service-card {
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin: 10px;
+  flex: 1 1 40%;
+  text-align: center;
+  background: rgba(255,255,255,0.95);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+
+.service-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+
+.service-card h4 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+
+
+.service-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+
+/* ==================== FORM ==================== */
+form input, form select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+
+form input[type="radio"],
+form input[type="checkbox"] {
+  width: auto;
+}
+
+
+form input[type="submit"] {
+  background: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 10px;
+  transition: background 0.3s ease;
+}
+
+
+form input[type="submit"]:hover {
+  background: #555;
+}
+
+
+/* ==================== FOOTER ==================== */
+footer {
+  background: rgba(0,0,0,0.7);
+  color: white;
+  padding: 20px;
+}
+
+
+.footer-container {
+  display: flex;
+  justify-content: space-evenly;
+  margin-bottom: 10px;
+}
+
+
+.footer-container div {
+  text-align: center;
+}
+
+
+.footer-container h4 {
+  margin-bottom: 5px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffd700;
+  text-transform: uppercase;
+  border-bottom: 2px solid #ffd700;
+  padding-bottom: 3px;
+}
+
+
+.footer-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+.footer-container ul li {
+  margin: 5px 0;
+}
+
+
+.footer-container ul li a {
+  color: #fff;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.footer-container ul li a:hover {
+  color: #ffd700;
+  text-decoration: underline;
+}
+
+
+footer p {
+  text-align: center;
+  font-size: 14px;
+}
+
+
+/* ==================== SWITCH BACKGROUND BUTTON ==================== */
+.switch-theme-button {
+  background-color: #ffd700;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+
+.switch-theme-button:hover {
+  background-color: #ffcc00;
+}
+
+.merch-item-price {
+  font-weight: bold;
+  color: #e74c3c;
+  margin: 5px 0;
+}
+
+
+.add-to-cart-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+
+.add-to-cart-btn:hover {
+  background: #218838;
+}
+
+
+.cart-link {
+  font-weight: bold;
+  color: white;
+}
+
+
+.cart-link:hover {
+  color: #ffd700;
+}
+
+
+
+
